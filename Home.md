@@ -1,2 +1,2 @@
 Welcome to the monsoon wiki!
-[Monsoon](../monsoon/README.md)
+[Monsoon](../README.md)
