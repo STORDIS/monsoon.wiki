@@ -1,2 +1,2 @@
 Welcome to the monsoon wiki!
-[Monsoon](../README.md)
+[Monsoon](https://github.com/STORDIS/monsoon/blob/main/README.md)
